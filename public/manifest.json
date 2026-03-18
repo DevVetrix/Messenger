@@ -1,0 +1,119 @@
+{
+  "name": "SecureChat Messenger",
+  "short_name": "SecureChat",
+  "description": "Защищённый мессенджер с End-to-End шифрованием. Отправляй сообщения, изображения и файлы безопасно. Работает оффлайн как нативное приложение на Android.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'><rect fill='%233b82f6' width='540' height='720'/><text x='50%' y='50%' font-size='48' fill='white' text-anchor='middle' dominant-baseline='middle' font-family='Arial'>SecureChat</text></svg>",
+      "sizes": "540x720",
+      "form_factor": "narrow",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 600'><rect fill='%233b82f6' width='1024' height='600'/><text x='50%' y='50%' font-size='72' fill='white' text-anchor='middle' dominant-baseline='middle' font-family='Arial'>SecureChat</text></svg>",
+      "sizes": "1024x600",
+      "form_factor": "wide",
+      "type": "image/svg+xml"
+    }
+  ],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><defs><linearGradient id='grad' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%233b82f6;stop-opacity:1' /><stop offset='100%' style='stop-color:%231e40af;stop-opacity:1' /></linearGradient></defs><rect fill='url(%23grad)' width='192' height='192' rx='45'/><g transform='translate(96,96)'><circle cx='-20' cy='-15' r='18' fill='white'/><circle cx='20' cy='-15' r='18' fill='white'/><path d='M -30 10 Q 0 50 30 10' fill='white' stroke='white' stroke-width='3' stroke-linecap='round'/></g></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><defs><linearGradient id='grad' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%233b82f6;stop-opacity:1' /><stop offset='100%' style='stop-color:%231e40af;stop-opacity:1' /></linearGradient></defs><rect fill='url(%23grad)' width='512' height='512' rx='120'/><g transform='translate(256,256)'><circle cx='-50' cy='-40' r='45' fill='white'/><circle cx='50' cy='-40' r='45' fill='white'/><path d='M -80 30 Q 0 130 80 30' fill='white' stroke='white' stroke-width='8' stroke-linecap='round'/></g></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><defs><mask id='mask-chrome'><rect fill='white' width='192' height='192'/><circle cx='96' cy='96' r='75' fill='black'/></mask></mask></defs><rect fill='%233b82f6' width='192' height='192' mask='url(%23mask-chrome)'/><circle cx='96' cy='96' r='75' fill='none' stroke='%233b82f6' stroke-width='20'/><g transform='translate(96,96)'><circle cx='-20' cy='-15' r='18' fill='%233b82f6'/><circle cx='20' cy='-15' r='18' fill='%233b82f6'/><path d='M -30 10 Q 0 50 30 10' fill='%233b82f6' stroke='%233b82f6' stroke-width='3' stroke-linecap='round'/></g></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><defs><mask id='mask-chrome-512'><rect fill='white' width='512' height='512'/><circle cx='256' cy='256' r='200' fill='black'/></mask></mask></defs><rect fill='%233b82f6' width='512' height='512' mask='url(%23mask-chrome-512)'/><circle cx='256' cy='256' r='200' fill='none' stroke='%233b82f6' stroke-width='50'/><g transform='translate(256,256)'><circle cx='-50' cy='-40' r='45' fill='%233b82f6'/><circle cx='50' cy='-40' r='45' fill='%233b82f6'/><path d='M -80 30 Q 0 130 80 30' fill='%233b82f6' stroke='%233b82f6' stroke-width='8' stroke-linecap='round'/></g></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": [
+    "productivity",
+    "social"
+  ],
+  "shortcuts": [
+    {
+      "name": "Новый чат",
+      "short_name": "Чат",
+      "description": "Создать новый чат или начать общение",
+      "url": "/?shortcut=new-chat",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect fill='%233b82f6' width='96' height='96' rx='20'/><g transform='translate(48,48)'><path d='M -20 -15 L -20 15 L 0 15 L 0 25 L 15 15 L 20 15 L 20 -15 Z' fill='white'/></g></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ],
+  "share_target": {
+    "action": "/share",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url",
+      "files": [
+        {
+          "name": "media",
+          "accept": [
+            "image/*",
+            "video/*"
+          ]
+        }
+      ]
+    }
+  },
+  "file_handlers": [
+    {
+      "action": "/open-file",
+      "accept": {
+        "image/*": [
+          ".jpg",
+          ".jpeg",
+          ".png",
+          ".gif"
+        ],
+        "application/pdf": [
+          ".pdf"
+        ]
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'><defs><linearGradient id='bg' x1='0%' y1='0%' x2='0%' y2='100%'><stop offset='0%' style='stop-color:%23f0f9ff;stop-opacity:1' /><stop offset='100%' style='stop-color:%23ffffff;stop-opacity:1' /></linearGradient></defs><rect fill='url(%23bg)' width='540' height='720'/><rect fill='%233b82f6' width='540' height='60'/><text x='20' y='40' font-size='24' fill='white' font-family='Arial' font-weight='bold'>Чаты</text><rect x='20' y='80' width='500' height='100' fill='white' rx='10' stroke='%23e5e7eb' stroke-width='1'/><circle cx='40' cy='130' r='25' fill='%2393c5fd'/><text x='75' y='120' font-size='14' fill='%23000' font-family='Arial' font-weight='bold'>Alice</text><text x='75' y='145' font-size='12' fill='%236b7280' font-family='Arial'>Привет, как дела?</text><rect x='20' y='190' width='500' height='100' fill='white' rx='10' stroke='%23e5e7eb' stroke-width='1'/><circle cx='40' cy='240' r='25' fill='%2393c5fd' opacity='0.7'/><text x='75' y='230' font-size='14' fill='%23000' font-family='Arial' font-weight='bold'>Bob</text><text x='75' y='255' font-size='12' fill='%236b7280' font-family='Arial'>Спасибо, хорошо!</text><text x='20' y='340' font-size='16' fill='%231f2937' font-family='Arial' font-weight='bold'>Защищённое общение</text><text x='20' y='365' font-size='12' fill='%236b7280' font-family='Arial'>✓ End-to-End Шифрование</text><text x='20' y='385' font-size='12' fill='%236b7280' font-family='Arial'>✓ Оффлайн режим</text><text x='20' y='405' font-size='12' fill='%236b7280' font-family='Arial'>✓ Push уведомления</text></svg>",
+      "sizes": "540x720",
+      "form_factor": "narrow",
+      "type": "image/svg+xml"
+    }
+  ],
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  "prefer_related_applications": false,
+  "related_applications": [],
+  "shortcuts_preference": "auto"
+}
